@@ -31,4 +31,4 @@ MMP helps an engine department plan work by voyage and operating segment, assign
 - The Windows EXE is currently **unsigned**. It bundles server-side code, but the browser-delivered UI code can still be inspected; binary packaging does not provide absolute source-code secrecy.
 - Each user's installed copy stores its own operational data. Readable source-code files are not distributed in the ZIP.
 
-**Current release line:** v0.11 (Windows portable package).
+**Current downloads:** See [MMP Releases](https://github.com/q10smith/MMP-Releases/releases). New tested Windows builds are published as Pre-releases automatically when a new version is committed to the private development repository.
