@@ -19,7 +19,7 @@ MMP helps an engine department plan work by voyage and operating segment, assign
 1. Go to **[Releases](https://github.com/q10smith/MMP-Releases/releases)** and open the latest release.
 2. Download the `MMP_vX.XX_Windows_x64.zip` asset. Extract the ZIP.
 3. Launch `MMP-Server.exe` on a Windows x64 PC in a writable folder.
-4. Server PC: `http://127.0.0.1:4173`; ECR PC: `http://<server-LAN-IP>:4173` (port 4173).
+4. Server PC: `http://127.0.0.1:4173`; ECR PC: `http://SERVER_IP:4173` (port 4173).
 5. Keep the server PC and executable running. Back up `MMP_SERVER_DATA` regularly.
 
 **Updating:** Stop the old server, back up your entire `MMP_SERVER_DATA` folder, then copy it alongside the updated executable in a writable folder before launching. Company Task Lists and live operational data are **not included** in releases.
